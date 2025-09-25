@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ulang Tahun</title>
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: rgb(1, 0, 0);
+    }
+
+    canvas {
+      border-radius: 16px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+      background: linear-gradient(180deg, #1b1b1b, #0f0f0f);
+    }
+
+    .hint {
+      position: fixed;
+      left: 12px;
+      bottom: 12px;
+      color: #eee;
+     font-family: 'Minecraftia', sans-serif;
+      font-size: 13px;
+      opacity: 0.8;
+    }
+  </style>
+  <link href="https://fonts.cdnfonts.com/css/minecraftia" rel="stylesheet"> 
+</head>
+<body>
+  <canvas id="c" width="600" height="600"></canvas>
+  <div class="hint">KLIK HATI</div>
+
+  <!-- ✅ Your external JavaScript goes here -->
+  <script src="script.js"></script>
+</body>
+</html>
